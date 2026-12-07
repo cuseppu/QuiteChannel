@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a10f21">
+  <meta name="description" content="Quiet Channel je psychologický horor na pracovnej ploche počítača. Tlačová správa, trailer, aktuálne screenshoty a kontakt na vývojársky tím.">
+  <meta property="og:title" content="Quiet Channel — technická podpora po pracovnej dobe">
+  <meta property="og:description" content="Pokazený modem je len začiatok. Spoznajte študentský psychologický horor Quiet Channel.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:image" content="assets/images/camera.png">
+  <title>Quiet Channel — Tlačová správa</title>
+  <link rel="icon" href="assets/images/camera-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#article">Prejsť na článok</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Quiet Channel, začiatok stránky"><img src="assets/images/camera-icon.png" width="40" height="40" alt=""><span>Quiet Channel</span></a>
+    <nav aria-label="Hlavná navigácia">
+      <a href="#article">O hre</a><a href="#trailer">Trailer</a><a href="#screenshots">Screenshoty</a><a href="#team">Tím</a>
+    </nav>
+    <a class="header-contact" href="mailto:shushpan1@ucm.sk">Kontakt pre médiá</a>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-grid">
+        <div>
+          <h1 id="page-title">Quiet Channel mení technickú podporu na <em>psychologický horor.</em></h1>
+          <p class="perex">Quiet Channel je naša študentská hororová hra. Celá hra vyzerá ako pracovná plocha počítača. Hráč pomáha zamestnancom s technickými problémami, ale postupne zisťuje, že už nejde len o pokazený modem. Jeho odpovede môžu rozhodnúť, či človek na druhej strane prežije.</p>
+          <div class="hero-actions"><a class="button primary" href="https://seppucu.itch.io/quietchannel" target="_blank" rel="noopener noreferrer">Stiahnuť na itch.io</a><a class="button secondary" href="#trailer">Pozrieť trailer</a></div>
+          <p class="release-note">Windows · Hra je v angličtine</p>
+        </div>
+        <aside class="hero-note" aria-label="Úvod do hry">
+          <img src="assets/images/avatar.png" alt="" width="100" height="100">
+          <p class="small-label">VAŠA NOVÁ PRACOVNÁ POZÍCIA</p>
+          <p class="job-title">Operátor<br>technickej podpory</p>
+          <p>Odpovedajte na správy.<br>Riaďte sa pokynmi.<br>Pomôžte im prežiť.</p>
+          <span class="agency">GOV DEF / OPERATOR 014</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trailer-section wrap" id="trailer" aria-labelledby="trailer-heading">
+      <div class="section-heading"><div><span class="eyebrow">PRVÝ POHĽAD</span><h2 id="trailer-heading">Vitajte v GOV DEF.</h2></div></div>
+      <div class="video-window">
+        <div class="window-bar"><span><img src="assets/images/camera-icon.png" width="22" height="22" alt=""> Quiet Channel — Trailer</span><span class="window-controls" aria-hidden="true">─ &nbsp; □ &nbsp; ×</span></div>
+        <div class="video-stage">
+          <video id="trailer-video" controls playsinline preload="metadata" poster="assets/images/trailer-poster.jpg" aria-label="Trailer Quiet Channel, úvodná sekvencia hry">
+            <source src="assets/video/quiet-channel-trailer.mp4" type="video/mp4">
+            Váš prehliadač nepodporuje video. <a href="assets/video/quiet-channel-trailer.mp4">Stiahnite si trailer.</a>
+          </video>
+          <button class="video-start" id="video-start" type="button" aria-label="Prehrať trailer"><span class="play-symbol" aria-hidden="true">▶</span><span>Prehrať trailer</span></button>
+        </div>
+      </div>
+      <p id="video-status" class="status" role="status"></p>
+    </section>
+
+    <div class="reading-layout wrap">
+      <article id="article" class="article-body" aria-labelledby="story-heading">
+        <span class="eyebrow">O HRE</span>
+        <h2 id="story-heading">Od bežnej poruchy<br>k neznámej hrozbe</h2>
+        <p>V hre sme Paul Carter, nový pracovník technickej podpory v agentúre GOV DEF. Na začiatku riešime obyčajné problémy kolegov. Niekto nemá internet, niekomu nefunguje zariadenie. Čítame e-maily, odpovedáme v messengeri a hľadáme informácie v archíve.</p>
+        <p>Neskôr sa začnú diať zvláštne veci. V systéme sú chyby a prichádzajú správy, ktoré už nevyzerajú ako normálne pracovné požiadavky. Ľudia potrebujú pomoc s anomáliami a my im môžeme poradiť iba cez počítač. Musíme zistiť, čo sa deje a čo im máme povedať.</p>
+
+        <figure class="article-image"><a href="assets/images/welcome-email.png" class="zoom-link" data-image="6" aria-label="Zväčšiť screenshot uvítacieho e-mailu"><img src="assets/images/welcome-email.png" width="1581" height="889" loading="lazy" alt="Uvítací e-mail od Grace z oddelenia HR na červenej pracovnej ploche GOV DEF."></a></figure>
+
+        <h3>Ako sa hra hrá</h3>
+        <p>Chceli sme, aby hra pripomínala starší Windows. Na ploche máme poštu, archív, messenger a kamery. Aplikácie otvárame ako na skutočnom počítači. Pri niektorých úlohách si najprv prečítame informácie v archíve a potom vyberieme odpoveď pre človeka, ktorý nám píše.</p>
+        <p>Nie všetky úlohy sú len o písaní. Sú tu aj minihry so vzdialeným prístupom a videá z kamier. Video sa v určitom momente zastaví a hráč musí vybrať, čo má človek urobiť ďalej. Podľa tejto voľby pokračuje ďalšie video. Rozhodnutie môže dopadnúť dobre, ale aj zle.</p>
+
+        <blockquote><span class="quote-mark" aria-hidden="true">“</span><p>Chceli sme urobiť takú hru, v ktorej hráč na začiatku nebude mať žiadne podozrenie. Ale ako bude postupovať v príbehu, pochopí, že od jeho rozhodnutí teraz závisí osud ľudí okolo neho.</p><footer><strong>Yelizaveta Shushpan</strong><span>Vedúca tímu</span></footer></blockquote>
+
+      </article>
+
+      <aside class="facts" aria-labelledby="facts-heading">
+        <span class="eyebrow">V SKRATKE</span><h2 id="facts-heading">Quiet Channel</h2>
+        <p class="pitch">Hororová hra, v ktorej pracujeme ako technická podpora. Cez správy a kamery pomáhame ľuďom s anomáliami. To, čo im poradíme, môže rozhodnúť o ich živote.</p>
+        <dl><div><dt>Žáner</dt><dd>Psychologický horor<br>Príbehová adventúra</dd></div><div><dt>Platforma</dt><dd>Windows</dd></div><div><dt>Herný režim</dt><dd>Jeden hráč</dd></div><div><dt>Jazyk hry</dt><dd>Angličtina</dd></div></dl>
+        <a class="button primary" href="https://seppucu.itch.io/quietchannel" target="_blank" rel="noopener noreferrer">Stránka hry na itch.io</a>
+      </aside>
+    </div>
+
+    <section class="gallery-section" id="screenshots" aria-label="Screenshoty z hry">
+      <div class="wrap">
+        <div class="gallery-grid">
+          <figure data-category="communication" class="gallery-featured"><a href="assets/images/mail-messenger.png" data-image="2"><img src="assets/images/mail-messenger.png" width="1580" height="887" loading="lazy" alt="Otvorený e-mail o zaseknutých dverách vedľa zeleného messengera s fotografiou dverí a tromi odpoveďami."></a></figure>
+          <figure data-category="intervention"><a href="assets/images/camera.png" data-image="4"><img src="assets/images/camera.png" width="1578" height="887" loading="lazy" alt="Kamerové video zo servisnej chodby s človekom a hrozbou za rohom."></a></figure>
+          <figure data-category="intervention"><a href="assets/images/remote-terminal.png" data-image="5"><img src="assets/images/remote-terminal.png" width="1578" height="884" loading="lazy" alt="Vzdialený terminál s prepojenými uzlami, tromi relé a časovým limitom."></a></figure>
+          <figure data-category="communication"><a href="assets/images/friendspace.png" data-image="3"><img src="assets/images/friendspace.png" width="1578" height="881" loading="lazy" alt="Fialové rozhranie FriendSpace so súkromnou komunikáciou Paula a Monicy White."></a></figure>
+          <figure data-category="desktop"><a href="assets/images/desktop.png" data-image="1"><img src="assets/images/desktop.png" width="1576" height="883" loading="lazy" alt="Pracovná plocha Doors 67 s ikonami aplikácií a novým e-mailovým upozornením."></a></figure>
+          <figure data-category="desktop"><a href="assets/images/login.png" data-image="0"><img src="assets/images/login.png" width="1579" height="884" loading="lazy" alt="Prihlasovacia obrazovka Quiet Channel s profilom Operator 014 a políčkom hesla."></a></figure>
+          <figure data-category="communication"><a href="assets/images/welcome-email.png" data-image="6"><img src="assets/images/welcome-email.png" width="1581" height="889" loading="lazy" alt="Uvítací e-mail od HR v aplikácii Mail."></a></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section wrap" id="team" aria-labelledby="team-heading">
+      <div class="team-intro"><h2 id="team-heading">Kto pracoval na projekte</h2><img class="team-photo" src="assets/images/team.png" width="1179" height="867" loading="lazy" alt="Spoločná práca na projekte pri počítačoch."></div>
+      <div class="team-list"><div><span class="role">PROGRAMOVANIE A VEDENIE TÍMU</span><h3>Yelizaveta Shushpan</h3></div><div><span class="role">2D A 3D GRAFIKA, ZVUKY</span><h3>Marcel Kazi</h3></div><div><span class="role">3D GRAFIKA A VIDEÁ</span><h3>Marek Slováček</h3></div></div>
+    </section>
+
+    <section class="press-contact" id="contact" aria-labelledby="contact-heading"><div class="wrap"><span class="eyebrow">PRE MÉDIÁ</span><h2 id="contact-heading">Chcete o hre napísať?</h2><a class="contact-email" href="mailto:shushpan1@ucm.sk">shushpan1@ucm.sk</a><p class="contact-person">Yelizaveta Shushpan · vedúca tímu</p></div></section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Galéria screenshotov"><div class="lightbox-top"><span id="lightbox-counter"></span><button type="button" class="icon-button" id="close-lightbox" aria-label="Zavrieť obrázok">×</button></div><img id="lightbox-image" src="assets/images/login.png" alt=""><div class="lightbox-bottom"><button type="button" id="previous-image">Predchádzajúci</button><button type="button" id="next-image">Nasledujúci</button></div></dialog>
+</body>
+</html>
